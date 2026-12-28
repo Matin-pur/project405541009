@@ -1,0 +1,4 @@
+build/
+electrolab
+electrolab_tests
+*.o
